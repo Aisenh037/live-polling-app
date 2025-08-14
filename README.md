@@ -1,70 +1,39 @@
-📊 Live Polling System
-This repository contains the source code for a full-stack, real-time polling application. It allows a presenter (or "Teacher") to create interactive polls and ask questions, while an audience (or "Students") can join the session to vote and engage with the content.
+# 📊 Live Polling System  
 
-✨ Features
-(Core Features)
-👥 Dual Personas: Separate, tailored interfaces for both presenters and participants.
+A full-stack, real-time polling application that enables **teachers/presenters** to create engaging, interactive polls while **students/participants** can join sessions, vote, and see results instantly.  
 
-⚡ Real-Time Communication: Utilizes WebSockets (Socket.io) for instant, seamless updates.
+---
 
-📝 Poll & Question Management: Presenters can create poll sessions, ask multiple questions, define options, set a correct answer, and configure a time limit for each question.
+## ✨ Features  
 
-📈 Live Results: Both presenters and participants can view poll results update in real-time, displayed in clear percentages.
+### **Core**
+- 👥 **Dual Personas** – Distinct, tailored interfaces for both presenters and participants.  
+- ⚡ **Real-Time Communication** – Powered by **Socket.io** for instant updates without page reloads.  
+- 📝 **Poll & Question Management** – Create polls, set multiple-choice options, mark correct answers, and add timers per question.  
+- 📈 **Live Results** – Results update instantly with percentage breakdowns visible to everyone.  
+- 🔗 **Shareable Session Link** – Easy participant joining via a unique link.  
 
-🔗 Shareable Link: Presenters are given a unique, shareable link for participants to easily join the poll.
+### **Enhanced**
+- 📜 **Poll History** – Presenters can review all questions and results from a session.  
+- 🛠️ **Participant Management** – View all connected users and remove disruptive participants.  
+- 💬 **Integrated Chat** – Real-time chat between presenter and participants.  
 
-(Enhanced Features)
-📜 Poll History: Presenters can review a summary of all previously asked questions and their final results within a session.
+---
 
-🛠️ Participant Management: Presenters can view a list of all connected participants and have the ability to remove them from the session.
+## 🛠️ Tech Stack  
+**Frontend:** React.js, socket.io-client, react-router-dom  
+**Backend:** Node.js, Express.js, socket.io  
+**Middleware:** cors  
 
-💬 Integrated Chat: A fully functional chat popup allows real-time messaging between the presenter and all participants.
+---
 
-🛠️ Technology Stack
-Frontend: React.js
+## 🚀 Getting Started  
 
-Real-time Communication: socket.io-client
+### **Prerequisites**
+- Node.js ≥ 14  
+- npm  
 
-Routing: react-router-dom
-
-Backend: Node.js with Express.js
-
-Real-time Communication: socket.io
-
-Middleware: cors
-
-🚀 Getting Started
-To run this project locally, you will need two separate terminal windows.
-
-Prerequisites
-Node.js (v14 or later)
-
-npm
-
-1. Clone the Repository
+### **1. Clone the Repository**
+```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 cd YOUR_REPOSITORY
-
-2. Setup the Backend (Server)
-# Navigate to the server directory
-cd server
-
-# Install dependencies
-npm install
-
-# Start the server (runs on http://localhost:4000)
-npm start
-
-3. Setup the Frontend (Client)
-In a new terminal window:
-
-# Navigate to the client directory
-cd client
-
-# Install dependencies
-npm install
-
-# Start the React application (runs on http://localhost:3000)
-npm start
-
-Your application should now be running locally. Open http://localhost:3000 in your browser to view it.
